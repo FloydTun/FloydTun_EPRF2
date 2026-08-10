@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Work Templates</title>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 15px;
+    max-width: 1000px;
+    background: #f3f3f3;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    background: #333;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.template {
+    background: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.template h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 180px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    resize: vertical;
+}
+
+button {
+    margin-top: 10px;
+    padding: 12px 18px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.clear-button {
+    background: #777;
+    margin-left: 5px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<h1>Work Templates</h1>
+
+
+<!-- ================================================= -->
+<!-- HISTORY -->
+<!-- ================================================= -->
+
+<div class="section-title">
+    <h2>HISTORY</h2>
+</div>
+
+
+<!-- PC -->
+
+<div class="template">
+
+<h3>PC</h3>
+
+<textarea id="pc">PC
+
+[ENTER PRESENTING COMPLAINT]</textarea>
+
+<button onclick="copyText('pc')">Copy PC</button>
+<button class="clear-button" onclick="resetText('pc', pcDefault)">Reset</button>
+
+</div>
+
+
+<!-- HPC -->
+
+<div class="template">
+
+<h3>HPC</h3>
+
+<textarea id="hpc">HPC
+
+[ENTER HISTORY OF PRESENTING COMPLAINT]</textarea>
+
+<button onclick="copyText('hpc')">Copy HPC</button>
+<button class="clear-button" onclick="resetText('hpc', hpcDefault)">Reset</button>
+
+</div>
+
+
+<!-- SE -->
+
+<div class="template">
+
+<h3>SE</h3>
+
+<textarea id="se">SE
+Nil fatigue
+Nil headache, nil dizziness or lightheadedness, nil visual changes, nil photophobia, nil altered sensations
+Nil SOB or SOBOE, nil cold or flu symptoms, nil pleuritic pain
+Nil chest pain, nil palpitations
+Nil nausea or vomiting, nil abdominal pain, nil flank pain, nil pain or stinging on urination, nil increased frequency of urination, nil dark/cloudy colours or strong odours, nil haematuria
+Last bowel motion: [ENTER TIME/DATE], nil diarrhoea
+Normal food and fluid intake
+Nil back pain
+Nil recent falls, injuries or trauma</textarea>
+
+<button onclick="copyText('se')">Copy SE</button>
+<button class="clear-button" onclick="resetText('se', seDefault)">Reset</button>
+
+</div>
+
+
+<!-- SHx -->
+
+<div class="template">
+
+<h3>SHx</h3>
+
+<textarea id="shx">SHx
+Lives with: [ENTER]
+Works as / Retired: [ENTER]
+Own home or retirement village: [ENTER]
+Maintains own ADLs and home management
+Receives support with ADLs and home management: [ENTER]
+House warm, clean and tidy
+Good family contact and support
+Nil concerns with access to, or engagement with primary healthcare
+Mobility aids: [ENTER]
+Has a medical alarm
+Nil accessibility concerns</textarea>
+
+<button onclick="copyText('shx')">Copy SHx</button>
+<button class="clear-button" onclick="resetText('shx', shxDefault)">Reset</button>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- EXAMINATION -->
+<!-- ================================================= -->
+
+<div class="section-title">
+    <h2>EXAMINATION</h2>
+</div>
+
+
+<!-- ON ARRIVAL -->
+
+<div class="template">
+
+<h3>ON ARRIVAL</h3>
+
+<textarea id="onarrival">ON ARRIVAL
+
+[ENTER INITIAL PRESENTATION / SCENE FINDINGS]</textarea>
+
+<button onclick="copyText('onarrival')">Copy ON ARRIVAL</button>
+<button class="clear-button" onclick="resetText('onarrival', onarrivalDefault)">Reset</button>
+
+</div>
+
+
+<!-- ON EXAMINATION -->
+
+<div class="template">
+
+<h3>ON EXAMINATION</h3>
+
+<textarea id="onexamination">ON EXAMINATION
+
+[ENTER GENERAL EXAMINATION FINDINGS]</textarea>
+
+<button onclick="copyText('onexamination')">Copy ON EXAMINATION</button>
+<button class="clear-button" onclick="resetText('onexamination', onexaminationDefault)">Reset</button>
+
+</div>
+
+
+<!-- GENERAL -->
+
+<div class="template">
+
+<h3>GENERAL</h3>
+
+<textarea id="general">GENERAL
+Appears undistressed
+Good personal hygiene
+Dressed appropriately
+Moist mucous membranes
+[ENTER OTHER GENERAL FINDINGS]</textarea>
+
+<button onclick="copyText('general')">Copy GENERAL</button>
+<button class="clear-button" onclick="resetText('general', generalDefault)">Reset</button>
+
+</div>
+
+
+<!-- NEURO -->
+
+<div class="template">
+
+<h3>NEURO</h3>
+
+<textarea id="neuro">NEURO
+Orientated to time, date, person and place
+Rational thought processes
+Answers questions appropriately
+FAST negative
+Nil facial droop, nil slurred speech, nil unilateral weakness
+Equal strength against resistance
+Recalls events, nil loss of consciousness with event
+Nil seizure activity or incontinence
+PEARL
+Nil nystagmus
+Good finger to nose and flappy fish coordination
+Good balance
+Mobilises independently with steady gait
+[ENTER OTHER NEURO FINDINGS]</textarea>
+
+<button onclick="copyText('neuro')">Copy NEURO</button>
+<button class="clear-button" onclick="resetText('neuro', neuroDefault)">Reset</button>
+
+</div>
+
+
+<!-- RESP -->
+
+<div class="template">
+
+<h3>RESP</h3>
+
+<textarea id="resp">RESP
+Regular and non laboured, RR [ENTER RR]
+Normal work of breathing
+Nil accessory muscle use
+Speaking full sentences
+Saturating at [ENTER SpO2]% on [ENTER O2 / ROOM AIR]
+Audible sounds
+Good equal air entry
+Nil stridor
+Nil wheeze or crackles on auscultation
+Nil calf pain or tenderness
+[ENTER OTHER RESP FINDINGS]</textarea>
+
+<button onclick="copyText('resp')">Copy RESP</button>
+<button class="clear-button" onclick="resetText('resp', respDefault)">Reset</button>
+
+</div>
+
+
+<!-- CARDIO -->
+
+<div class="template">
+
+<h3>CARDIO</h3>
+
+<textarea id="cardio">CARDIO
+Strong regular radial pulse
+HR: [ENTER HR]
+Skin warm, dry and well perfused
+Nil diaphoresis
+Cap refill less than 3 seconds
+Nil JVD or peripheral oedema
+Afebrile
+Temperature: [ENTER TEMP]
+BP: [ENTER BP]
+Nil postural hypotension
+12 lead - [ENTER ECG FINDINGS]</textarea>
+
+<button onclick="copyText('cardio')">Copy CARDIO</button>
+<button class="clear-button" onclick="resetText('cardio', cardioDefault)">Reset</button>
+
+</div>
+
+
+<!-- ABDO -->
+
+<div class="template">
+
+<h3>ABDO</h3>
+
+<textarea id="abdo">ABDO
+Abdomen soft and non tender
+Nil rebound tenderness
+Nil masses, scars or distension
+Nil swelling
+Nil guarding
+Active bowel sounds
+Normoglycaemic
+BGL: [ENTER BGL]
+[ENTER OTHER ABDOMINAL FINDINGS]</textarea>
+
+<button onclick="copyText('abdo')">Copy ABDO</button>
+<button class="clear-button" onclick="resetText('abdo', abdoDefault)">Reset</button>
+
+</div>
+
+
+<!-- MSS -->
+
+<div class="template">
+
+<h3>MSS</h3>
+
+<textarea id="mss">MSS
+Mobilises independently
+Equal strength in limbs
+Nil signs of head injury
+Nil neck pain on palpation
+[ENTER OTHER MSS FINDINGS]</textarea>
+
+<button onclick="copyText('mss')">Copy MSS</button>
+<button class="clear-button" onclick="resetText('mss', mssDefault)">Reset</button>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- JAVASCRIPT -->
+<!-- ================================================= -->
+
+<script>
+
+/*
+-------------------------------------------------------
+COPY FUNCTION
+-------------------------------------------------------
+*/
+
+function copyText(id) {
+
+    const text = document.getElementById(id).value;
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(text).then(function() {
+
+            alert("Copied to clipboard");
+
+        });
+
+    } else {
+
+        const textarea = document.getElementById(id);
+
+        textarea.focus();
+        textarea.select();
+
+        document.execCommand("copy");
+
+        alert("Copied to clipboard");
+
+    }
+
+}
+
+
+/*
+-------------------------------------------------------
+DEFAULT TEXT
+-------------------------------------------------------
+*/
+
+const pcDefault = document.getElementById("pc").value;
+const hpcDefault = document.getElementById("hpc").value;
+const seDefault = document.getElementById("se").value;
+const shxDefault = document.getElementById("shx").value;
+
+const onarrivalDefault = document.getElementById("onarrival").value;
+const onexaminationDefault = document.getElementById("onexamination").value;
+const generalDefault = document.getElementById("general").value;
+const neuroDefault = document.getElementById("neuro").value;
+const respDefault = document.getElementById("resp").value;
+const cardioDefault = document.getElementById("cardio").value;
+const abdoDefault = document.getElementById("abdo").value;
+const mssDefault = document.getElementById("mss").value;
+
+
+/*
+-------------------------------------------------------
+RESET FUNCTION
+-------------------------------------------------------
+*/
+
+function resetText(id, defaultText) {
+
+    document.getElementById(id).value = defaultText;
+
+}
+
+</script>
+
+</body>
+</html>
